@@ -36,7 +36,7 @@ bibtex_author: Mart{\'\i}nez-Mart{\'\i}nez, Josu{\'e} and Holodnak, John T and B
   Olivia and Nabavi, Sheida and Aguiar, Derek and Wollaber, Allan
 author:
 - given: Josué
-  family: Martı́nez-Martı́nez
+  family: Martínez-Martínez
 - given: John T
   family: Holodnak
 - given: Olivia
